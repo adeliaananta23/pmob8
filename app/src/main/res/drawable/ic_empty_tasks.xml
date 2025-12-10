@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Circle background -->
+    <path
+        android:pathData="M100,100m-80,0a80,80 0,1 1,160 0a80,80 0,1 1,-160 0"
+        android:fillColor="#FFF0E6F6"/>
+
+    <!-- Checkmark circle -->
+    <path
+        android:pathData="M100,60C77.9,60 60,77.9 60,100C60,122.1 77.9,140 100,140C122.1,140 140,122.1 140,100C140,77.9 122.1,60 100,60ZM95,120L75,100L81,94L95,108L119,84L125,90L95,120Z"
+        android:fillColor="#FFCDD5DD"
+        android:fillAlpha="0.5"/>
+
+    <!-- Plus icon -->
+    <path
+        android:pathData="M130,95h-25v-25h-10v25h-25v10h25v25h10v-25h25z"
+        android:fillColor="#FFB4A7D6"
+        android:fillAlpha="0.7"/>
+</vector>
